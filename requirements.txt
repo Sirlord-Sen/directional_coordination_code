@@ -1,0 +1,17 @@
+# Directional Coordination Analysis Toolbox — dependencies
+# Core (required for all core metrics)
+numpy>=1.22
+scipy>=1.8
+scikit-learn>=1.1
+statsmodels>=0.13
+
+# Figures (optional; only for the example plotting)
+matplotlib>=3.5
+
+# External cortical hierarchy alignment (optional; used by dcoord.hierarchy_alignment)
+#   - brainspace provides the diffusion-map gradient and the Moran spectral-randomization null.
+#   - enigmatoolbox provides the group HCP functional-connectivity matrix used to build the gradient.
+# The toolbox falls back to a self-contained implementation when these are absent, but installing
+# them reproduces the manuscript pipeline exactly.
+brainspace>=0.1.10
+# enigmatoolbox            # install from: pip install git+https://github.com/MICA-MNI/ENIGMA.git
